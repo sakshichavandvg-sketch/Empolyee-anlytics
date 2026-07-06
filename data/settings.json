@@ -1,0 +1,8 @@
+{
+  "app_name": "Mountain Expedition Performance Intelligence Platform",
+  "theme": "light",
+  "csv_path": "C:\\Users\\user\\OneDrive\\Desktop\\Project\\Python\\Empolyee anlytics\\data\\WA_Fn-UseC_-HR-Employee-Attrition.csv",
+  "last_model": "Logistic Regression",
+  "auto_save": true,
+  "show_tooltips": true
+}

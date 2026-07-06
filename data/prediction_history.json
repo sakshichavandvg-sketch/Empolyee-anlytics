@@ -1,0 +1,26 @@
+[
+  {
+    "employee": "TEST01",
+    "name": "Test Climber",
+    "prediction": "Leave",
+    "confidence": 53.5,
+    "model": "Logistic Regression",
+    "timestamp": "2026-06-23 22:40:41"
+  },
+  {
+    "employee": "TEST02",
+    "name": "Senior Climber",
+    "prediction": "Stay",
+    "confidence": 49.3,
+    "model": "Logistic Regression",
+    "timestamp": "2026-06-23 22:40:41"
+  },
+  {
+    "employee": "E-999",
+    "name": "Test Climber",
+    "prediction": "Stay",
+    "confidence": 33.4,
+    "model": "Decision Tree",
+    "timestamp": "2026-06-23 22:47:47"
+  }
+]
